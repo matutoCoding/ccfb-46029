@@ -16,3 +16,8 @@ node_modules/
 __pycache__/
 .venv/
 venv/
+
+# 构建与自动化截图产物
+dist/
+scripts/shots/
+*.local
